@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:warsi_admin/addnewproduct.dart';
-import 'package:warsi_admin/addproduct.dart';
-import 'package:warsi_admin/approveandreviews.dart';
-import 'package:warsi_admin/deletepage.dart';
-import 'package:warsi_admin/editcategory.dart';
-import 'package:warsi_admin/editpage.dart';
-import 'package:warsi_admin/reviewsandrating.dart';
-import 'package:warsi_admin/varientpage.dart';
-import 'package:warsi_admin/vendorsinventory.dart';
-import 'package:warsi_admin/viewproductcategoriespage.dart';
+import 'package:warsi_admin/views/product/addnewproduct.dart';
+import 'package:warsi_admin/views/product/addproduct.dart';
+import 'package:warsi_admin/views/vendor/approveandreviews.dart';
+import 'package:warsi_admin/views/delete/deletepage.dart';
+import 'package:warsi_admin/views/editcategory.dart';
+import 'package:warsi_admin/views/editpage.dart';
+import 'package:warsi_admin/views/reviewsandrating.dart';
+import 'package:warsi_admin/views/varientpage.dart';
+import 'package:warsi_admin/views/vendor/vendorsinventory.dart';
+import 'package:warsi_admin/views/viewproductcategoriespage.dart';
 
 
 

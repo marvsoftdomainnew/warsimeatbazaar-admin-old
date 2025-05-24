@@ -3,7 +3,7 @@ import 'package:image_picker/image_picker.dart';
 
 import 'dart:io';
 
-import 'package:warsi_admin/welcome.dart';
+import 'package:warsi_admin/views/dashboard/dashboard_screen.dart';
 
 class AddProductPage extends StatefulWidget {
   @override
@@ -54,7 +54,7 @@ class _AddProductPageState extends State<AddProductPage> {
           onPressed: () {
             Navigator.pushReplacement(context,
                 MaterialPageRoute(
-                    builder: (context) =>Welcome() ));
+                    builder: (context) =>DashboardScreen() ));
           }, icon: Icon(Icons.arrow_back,color: Colors.white,)),
         title: Center(
           child: Text(

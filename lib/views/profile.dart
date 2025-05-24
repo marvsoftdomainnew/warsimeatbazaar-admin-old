@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:warsi_admin/welcome.dart';
+import 'package:warsi_admin/views/dashboard/dashboard_screen.dart';
 
 
 
@@ -10,7 +10,7 @@ class EditProfilePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        leading: IconButton(onPressed:(){Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>Welcome()));} , icon: Icon(Icons.arrow_back,color: Colors.white,)),
+        leading: IconButton(onPressed:(){Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>DashboardScreen()));} , icon: Icon(Icons.arrow_back,color: Colors.white,)),
 
         backgroundColor: Colors.blue,
         elevation: 0,

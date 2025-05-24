@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:warsi_admin/welcome.dart';
+import 'package:warsi_admin/views/dashboard/dashboard_screen.dart';
 
 class EditProductPage extends StatelessWidget {
   final _formKey = GlobalKey<FormState>();
@@ -24,7 +24,7 @@ class EditProductPage extends StatelessWidget {
           leading: IconButton(onPressed: (){
             Navigator.pushReplacement(context,
                 MaterialPageRoute(
-                    builder: (context) =>Welcome() ));
+                    builder: (context) =>DashboardScreen() ));
           }, icon: Icon(Icons.arrow_back,color: Colors.white,)),
           title: Center(child: Text('Edit Product',style: TextStyle(color: Colors.white),))),
       body: Padding(

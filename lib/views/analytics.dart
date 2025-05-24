@@ -1,6 +1,6 @@
 import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
-import 'package:warsi_admin/welcome.dart';
+import 'package:warsi_admin/views/dashboard/dashboard_screen.dart';
 
 class AnalyticsPage extends StatefulWidget {
   @override
@@ -17,7 +17,7 @@ class _AnalyticsPageState extends State<AnalyticsPage> {
 
         {
           Navigator.pushReplacement(context,
-              MaterialPageRoute(builder: (context)=>Welcome()));
+              MaterialPageRoute(builder: (context)=>DashboardScreen()));
         },
             icon: Icon(Icons.arrow_back_ios,color: Colors.white,)),
 

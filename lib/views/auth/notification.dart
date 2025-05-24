@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:warsi_admin/welcome.dart';
+import 'package:warsi_admin/views/dashboard/dashboard_screen.dart';
 
 
 class NotificationPage extends StatelessWidget {
@@ -31,7 +31,7 @@ class NotificationPage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         leading: IconButton(onPressed: (){
-          Navigator.pushReplacement(context,MaterialPageRoute(builder: (context)=>Welcome()));
+          Navigator.pushReplacement(context,MaterialPageRoute(builder: (context)=>DashboardScreen()));
         }, icon: Icon(Icons.arrow_back,color: Colors.white,)),
         title: Center(child: Text('Notifications',style: TextStyle(color: Colors.white),)),
         backgroundColor: Colors.blue,

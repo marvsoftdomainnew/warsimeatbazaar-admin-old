@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:warsi_admin/views/dashboard/dashboard_screen.dart';
 
-import 'welcome.dart';
 
 class ReviewsAndRatingsPage extends StatefulWidget {
   @override
@@ -79,7 +79,7 @@ class _ReviewsAndRatingsPageState extends State<ReviewsAndRatingsPage> {
         leading: IconButton(onPressed: (){
       Navigator.pushReplacement(context,
           MaterialPageRoute(
-              builder: (context) =>Welcome() ));
+              builder: (context) =>DashboardScreen() ));
     }, icon: Icon(Icons.arrow_back,color: Colors.white,)),
 
         title: Center(

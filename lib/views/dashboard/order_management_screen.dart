@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
 class OrderManagementScreen extends StatefulWidget {
+  const OrderManagementScreen({super.key});
+
   @override
   State<OrderManagementScreen> createState() => _OrderManagementScreenState();
 }

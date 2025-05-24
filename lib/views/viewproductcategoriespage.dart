@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:warsi_admin/productManagement.dart';
+import 'package:warsi_admin/views/dashboard/product_management_screen.dart';
 
 
 class ViewProductCategoriesPage extends StatefulWidget {

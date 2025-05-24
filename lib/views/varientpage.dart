@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'welcome.dart';
+import 'package:warsi_admin/views/dashboard/dashboard_screen.dart';
 
 
 class ProductVariantsPage extends StatelessWidget {
@@ -10,7 +10,7 @@ class ProductVariantsPage extends StatelessWidget {
         leading: IconButton(onPressed: (){
           Navigator.pushReplacement(context,
               MaterialPageRoute(
-                  builder: (context) =>Welcome() ));
+                  builder: (context) =>DashboardScreen() ));
         }, icon: Icon(Icons.arrow_back,color: Colors.white,)),
         title: Center(child: Text('Product Variants',style: TextStyle(color: Colors.white),)),
         backgroundColor: Colors.blue,

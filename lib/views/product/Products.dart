@@ -3,7 +3,7 @@
 
 
 import 'package:flutter/material.dart';
-import 'package:warsi_admin/welcome.dart';
+import 'package:warsi_admin/views/dashboard/dashboard_screen.dart';
 
 class ProductListScreen extends StatefulWidget {
   @override
@@ -16,7 +16,7 @@ class _ProductListScreenState extends State<ProductListScreen> {
     return Scaffold(
       appBar: AppBar(
         leading: IconButton(onPressed: (){
-          Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>Welcome()));
+          Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>DashboardScreen()));
         }, icon: Icon(Icons.arrow_back_ios,color: Colors.white,)),
         title: Text('Product Listings'),
         backgroundColor: Colors.red[800],

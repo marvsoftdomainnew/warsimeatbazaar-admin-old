@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'welcome.dart';
+import 'package:warsi_admin/views/dashboard/dashboard_screen.dart';
 
 class VendorListScreen extends StatefulWidget {
   @override
@@ -39,7 +39,7 @@ class _VendorListScreenState extends State<VendorListScreen> {
         leading: IconButton(onPressed: (){
 
             Navigator.pushReplacement(context,
-                MaterialPageRoute(builder: (context)=>Welcome()));
+                MaterialPageRoute(builder: (context)=>DashboardScreen()));
 
         }, icon: Icon(Icons.arrow_back,color: Colors.white,)),
         title: Center(child: Text('Vendor Management',style: TextStyle(color: Colors.white),)),

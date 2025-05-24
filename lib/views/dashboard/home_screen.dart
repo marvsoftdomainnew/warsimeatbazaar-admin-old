@@ -1,17 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:fl_chart/fl_chart.dart';
-import 'package:warsi_admin/activevenders.dart';
-import 'package:warsi_admin/deletedvendors.dart';
-import 'package:warsi_admin/loginpage.dart';
-import 'package:warsi_admin/notification.dart';
-import 'package:warsi_admin/profile.dart';
-import 'package:warsi_admin/vendorsinventory.dart';
+import 'package:warsi_admin/views/activevenders.dart';
+import 'package:warsi_admin/views/delete/deletedvendors.dart';
+import 'package:warsi_admin/views/auth/loginpage.dart';
+import 'package:warsi_admin/views/auth/notification.dart';
+import 'package:warsi_admin/views/profile.dart';
+import 'package:warsi_admin/views/vendor/vendorsinventory.dart';
+import '../vendor/Vendors.dart';
 
-import 'Vendors.dart';
+class HomeScreen extends StatefulWidget {
+  const HomeScreen({super.key});
 
+  @override
+  State<HomeScreen> createState() => _HomeScreenState();
+}
 
-
-class DashboardScreen extends StatelessWidget {
+class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -35,7 +39,7 @@ class DashboardScreen extends StatelessWidget {
               // Sales Overview with Pie Chart
               Text('Sales Overview', style: Theme.of(context).textTheme.titleLarge),
               SizedBox(height: 200, child: _buildSalesPieChart()),
-              
+
               SizedBox(height: 20),
               // Order Summary
               Text('Order Summary', style: Theme.of(context).textTheme.titleLarge),

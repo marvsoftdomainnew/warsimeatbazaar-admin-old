@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:warsi_admin/welcome.dart';
+import 'package:warsi_admin/views/dashboard/dashboard_screen.dart';
 
 class ActiveVendors extends StatefulWidget {
   @override
@@ -48,7 +48,7 @@ class _ActiveVendorsState extends State<ActiveVendors> {
 
         leading: IconButton(onPressed: (){
 
-          Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>Welcome()));
+          Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>DashboardScreen()));
         }, icon: Icon(Icons.arrow_back,color: Colors.white,)),
         title: Center(child: Text('Vendor Management',style: TextStyle(color: Colors.white),)),
         backgroundColor: Colors.blue,

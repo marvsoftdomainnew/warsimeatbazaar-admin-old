@@ -1,13 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:warsi_admin/welcome.dart';
-
-
+import '../dashboard/dashboard_screen.dart';
 
 class LoginScreen extends StatefulWidget {
   @override
   _LoginScreenState createState() => _LoginScreenState();
 }
-
 
 class _LoginScreenState extends State<LoginScreen> {
   final TextEditingController _usernameController = TextEditingController();
@@ -31,8 +28,7 @@ class _LoginScreenState extends State<LoginScreen> {
     // In a real app, check for login validation here and handle accordingly
     Navigator.pushReplacement(
       context,
-      MaterialPageRoute(builder: (context) =>
-          Welcome()),
+      MaterialPageRoute(builder: (context) => DashboardScreen()),
     );
   }
 
@@ -45,8 +41,7 @@ class _LoginScreenState extends State<LoginScreen> {
           Container(
             decoration: BoxDecoration(
               gradient: LinearGradient(
-                colors: [Colors.blue,
-                  Colors.blue],
+                colors: [Colors.blue, Colors.blue],
                 begin: Alignment.topCenter,
                 end: Alignment.bottomCenter,
               ),
@@ -80,8 +75,7 @@ class _LoginScreenState extends State<LoginScreen> {
                         TextField(
                           controller: _usernameController,
                           decoration: InputDecoration(
-                            prefixIcon: Icon(Icons.person, color: Colors.blue,
-                            ),
+                            prefixIcon: Icon(Icons.person, color: Colors.blue),
                             labelText: 'Username',
                             border: OutlineInputBorder(
                               borderRadius: BorderRadius.circular(30),
@@ -94,9 +88,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           controller: _passwordController,
                           obscureText: true,
                           decoration: InputDecoration(
-                            prefixIcon: Icon(Icons.lock,
-                              color: Colors.blue,
-                            ),
+                            prefixIcon: Icon(Icons.lock, color: Colors.blue),
                             labelText: 'Password',
                             border: OutlineInputBorder(
                               borderRadius: BorderRadius.circular(30),
@@ -108,35 +100,32 @@ class _LoginScreenState extends State<LoginScreen> {
                         _isLoading
                             ? CircularProgressIndicator()
                             : SizedBox(
-                          width: double.infinity,
-                          child: ElevatedButton(
-                            onPressed: login,
-                            style: ElevatedButton.styleFrom(
-                              padding: EdgeInsets.symmetric(vertical: 15),
-                              backgroundColor: Colors.blue,
+                              width: double.infinity,
+                              child: ElevatedButton(
+                                onPressed: login,
+                                style: ElevatedButton.styleFrom(
+                                  padding: EdgeInsets.symmetric(vertical: 15),
+                                  backgroundColor: Colors.blue,
 
-                              shape: RoundedRectangleBorder(
-                                borderRadius: BorderRadius.circular(30),
+                                  shape: RoundedRectangleBorder(
+                                    borderRadius: BorderRadius.circular(30),
+                                  ),
+                                ),
+                                child: Text(
+                                  'Login',
+                                  style: TextStyle(
+                                    fontSize: 18,
+                                    color: Colors.white,
+                                  ),
+                                ),
                               ),
                             ),
-                            child: Text(
-                              'Login',
-                              style: TextStyle(
-                                fontSize: 18,
-                                color: Colors.white,
-                              ),
-                            ),
-                          ),
-                        ),
                         SizedBox(height: 20),
                         // Error message (if any)
                         if (_errorMessage.isNotEmpty)
                           Text(
                             _errorMessage,
-                            style: TextStyle(
-                              color: Colors.red,
-                              fontSize: 16,
-                            ),
+                            style: TextStyle(color: Colors.red, fontSize: 16),
                           ),
                       ],
                     ),

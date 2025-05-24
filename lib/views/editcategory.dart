@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'dart:io';
 
-import 'package:warsi_admin/welcome.dart';
+import 'package:warsi_admin/views/dashboard/dashboard_screen.dart';
 
 
 
@@ -59,7 +59,7 @@ class _EditCategoryState extends State<EditCategory> {
         leading: IconButton(onPressed: (){
           Navigator.pushReplacement(context,
               MaterialPageRoute(
-                  builder: (context) =>Welcome() ));
+                  builder: (context) =>DashboardScreen() ));
         }, icon: Icon(Icons.arrow_back,color: Colors.white,)),
         title: Center(
           child: Text(

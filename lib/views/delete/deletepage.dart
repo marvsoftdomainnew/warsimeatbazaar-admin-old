@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:warsi_admin/welcome.dart';
+import 'package:warsi_admin/views/dashboard/dashboard_screen.dart';
 
 
 class DeleteProductPage extends StatelessWidget {
@@ -18,7 +18,7 @@ class DeleteProductPage extends StatelessWidget {
           leading: IconButton(onPressed: (){
             Navigator.pushReplacement(context,
                 MaterialPageRoute(
-                    builder: (context) =>Welcome() ));
+                    builder: (context) =>DashboardScreen() ));
           }, icon: Icon(Icons.arrow_back,color: Colors.white,)),          title: Center(child: Text('Delete Product',style: TextStyle(color: Colors.white),))),
       body: ListView.builder(
         itemCount: 5, // Replace with product list count
