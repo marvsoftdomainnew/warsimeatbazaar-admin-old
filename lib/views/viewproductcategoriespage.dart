@@ -10,7 +10,7 @@ class ViewProductCategoriesPage extends StatefulWidget {
 
 class _ViewProductCategoriesPageState extends State<ViewProductCategoriesPage> {
   // Example list of categories (to be replaced with actual data from the backend)
-  // dj jkfdhjbh
+  // dj jkfdhjbhjg nidgkjfhb
   List<Map<String, dynamic>> categories = [
     {
       'id': 1,
